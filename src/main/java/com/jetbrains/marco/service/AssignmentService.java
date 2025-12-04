@@ -35,28 +35,15 @@ public class AssignmentService implements SimpleAssignmentStrategy {
         List<Employee> employees = employeeRepository.getEmployees();
         List<Task> tasks = taskRepository.getTasks();
 
-        Map<String, Employee> skillToEmployee = new HashMap<>();
-        for (Employee employee : employees) {
-            if (employee.getSkills() == null) continue;
-            for (String skill : employee.getSkills()) {
-                skillToEmployee.putIfAbsent(skill, employee);
-            }
-        }
-
         Map<Task, Employee> assignment = new HashMap<>();
-        for (Task task : tasks) {
-            Employee match = skillToEmployee.get(task.getSkill());
-            if (match != null) {
-                assignment.put(task, match);
-            }
-        }
 
+        tasks.forEach(task ->
+                employees.stream()
+                        .filter(employee -> employee.getSkills() != null && employee.getSkills().contains(task.getSkill()))
+                        .findFirst()
+                        .ifPresent(employee -> assignment.put(task, employee))
+        );
         return assignment;
     }
 
-    public void printAssignments() {
-        Map<Task, Employee> assignments = createAssignments();
-        assignments.forEach((task, employee) ->
-                System.out.println(task.getName() + " -> " + employee.getName()));
-    }
 }
