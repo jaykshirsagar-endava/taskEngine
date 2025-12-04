@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/main/java/com/jetbrains/marco/AppConfig.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/com/jetbrains/marco/AppConfig.java" />
+              <option name="updatedContent" value="package com.jetbrains.marco;&#10;&#10;import org.springframework.context.annotation.ComponentScan;&#10;import org.springframework.context.annotation.Configuration;&#10;&#10;@Configuration&#10;@ComponentScan(basePackages = &quot;com.jetbrains.marco&quot;)&#10;public class AppConfig {&#10;}&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/com/jetbrains/marco/model/Employee.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/com/jetbrains/marco/model/Employee.java" />
+              <option name="originalContent" value="package com.jetbrains.marco.model;&#10;&#10;import lombok.AllArgsConstructor;&#10;import lombok.Data;&#10;&#10;import java.util.List;&#10;&#10;@Data&#10;@AllArgsConstructor&#10;public class Employee {&#10;    private String name;&#10;    private List&lt;String&gt; skills;&#10;}&#10;" />
+              <option name="updatedContent" value="package com.jetbrains.marco.model;&#10;&#10;import lombok.AllArgsConstructor;&#10;import lombok.Data;&#10;&#10;import java.util.List;&#10;&#10;@Data&#10;@AllArgsConstructor&#10;public class Employee {&#10;    private String name;&#10;    private List&lt;String&gt; skills;&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/com/jetbrains/marco/model/Task.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/com/jetbrains/marco/model/Task.java" />
+              <option name="originalContent" value="package com.jetbrains.marco.model;&#10;&#10;import lombok.AllArgsConstructor;&#10;import lombok.Data;&#10;&#10;@Data&#10;@AllArgsConstructor&#10;public class Task {&#10;    private String name;&#10;    private String skill;&#10;}&#10;" />
+              <option name="updatedContent" value="package com.jetbrains.marco.model;&#10;&#10;import lombok.AllArgsConstructor;&#10;import lombok.Data;&#10;&#10;@Data&#10;@AllArgsConstructor&#10;public class Task {&#10;    private String name;&#10;    private String skill;&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
